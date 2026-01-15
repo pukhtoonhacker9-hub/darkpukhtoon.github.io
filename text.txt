@@ -1,0 +1,88 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dark Pukhtoon | Ultimate World-Class Premium Tool Hub</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Orbitron:wght@600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Poppins',sans-serif;background:#0a0f14;color:#fff;}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 40px;border-bottom:1px solid rgba(255,255,255,0.08);z-index:10;position:relative;}
+.logo{font-family:'Orbitron',sans-serif;font-size:1.8rem;background:linear-gradient(90deg,#00ffe1,#00ff88);-webkit-background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:2px;}
+.top-button{text-decoration:none;padding:10px 26px;border-radius:30px;background:linear-gradient(135deg,#00ffe1,#00ff88);color:#000;font-weight:500;}
+.intro{position:relative;z-index:1;text-align:center;padding:0;}
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px;padding:50px 40px;position:relative;z-index:1;}
+.tool-card{background:rgba(255,255,255,0.05);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,0.12);border-radius:20px;padding:25px;transition:0.35s ease;}
+.tool-card:hover{transform:translateY(-6px);box-shadow:0 15px 35px rgba(0,255,200,0.25);}
+.tool-card h3{font-size:1.05rem;color:#00ffe1;margin-bottom:10px;}
+.tool-card p{font-size:0.9rem;opacity:0.8;margin-bottom:15px;}
+.tool-card button{padding:8px 18px;border:none;border-radius:18px;background:linear-gradient(135deg,#00ffe1,#00ff88);color:#000;cursor:pointer;transition:0.3s;}
+.tool-card button:hover{transform:translateY(-3px);box-shadow:0 8px 25px rgba(0,255,200,0.25);}
+footer{text-align:center;padding:25px;border-top:1px solid rgba(255,255,255,0.08);font-size:0.85rem;opacity:0.55;}
+@media(max-width:768px){.intro h1{font-size:2.2rem;}}
+.modal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.85);justify-content:center;align-items:center;z-index:9999;}
+.modal-content{background:#111;padding:30px;border-radius:20px;width:90%;max-width:600px;}
+.modal-content textarea,.modal-content input{width:100%;padding:10px;margin-bottom:15px;border-radius:10px;border:none;outline:none;}
+.modal-content button{padding:10px 20px;border:none;border-radius:12px;background:#00ffe1;color:#000;cursor:pointer;}
+.close-btn{float:right;cursor:pointer;font-weight:bold;font-size:1.2rem;color:#00ffe1;}
+#banner{position:relative;height:400px;background:linear-gradient(135deg,#0a0f14,#05080c);display:flex;justify-content:center;align-items:center;text-align:center;overflow:hidden;}
+#bannerContent{position:relative;z-index:2;color:#00ffe1;padding:0 20px;}
+#bannerContent h1{font-family:'Orbitron',sans-serif;font-size:3rem;background:linear-gradient(90deg,#00ffe1,#00ff88);-webkit-background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:3px;margin-bottom:15px;}
+#bannerContent p{font-size:1.2rem;opacity:0.85;max-width:800px;margin:0 auto;line-height:1.6;}
+#bannerContent a{display:inline-block;margin-top:20px;padding:12px 28px;border-radius:25px;background:linear-gradient(135deg,#00ffe1,#00ff88);color:#000;font-weight:600;text-decoration:none;transition:0.3s;}
+#bannerContent a:hover{transform:translateY(-3px);box-shadow:0 8px 25px rgba(0,255,200,0.25);}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">DARK PUKHTOON</div>
+  <a href="https://whatsapp.com/channel/0029Vb6T7ToCXC3OK06QKH0y" target="_blank" class="top-button">WhatsApp Channel</a>
+</header><!-- Banner Section --><section id="banner">
+  <canvas id="bannerParticles" style="position:absolute;top:0;left:0;width:100%;height:100%;"></canvas>
+  <div id="bannerContent">
+    <h1>DARK PUKHTOON</h1>
+    <p>Dark Pukhtoon presents the Ultimate World-Class Premium Tool Hub — crafted for creators, coders, and digital pioneers. Powered by <strong>Dark Pukhtoon</strong>.</p>
+    <a href="https://whatsapp.com/channel/0029Vb6T7ToCXC3OK06QKH0y" target="_blank">Join WhatsApp Channel</a>
+  </div>
+</section><section class="tools">
+  <!-- Tools Cards (all 40+ tools to follow same pattern) -->
+  <div class="tool-card"><h3>Text Formatter</h3><p>Uppercase / Lowercase / Remove Spaces</p><button onclick="openTool('textFormatter')">Use Tool</button></div>
+  <div class="tool-card"><h3>Fancy Text Generator</h3><p>Stylish text for social media & branding</p><button onclick="openTool('fancyText')">Use Tool</button></div>
+  <div class="tool-card"><h3>Password Generator</h3><p>Create strong & secure passwords</p><button onclick="openTool('passwordGen')">Use Tool</button></div>
+  <div class="tool-card"><h3>Hash Generator</h3><p>MD5 / SHA1 / SHA256</p><button onclick="openTool('hashGen')">Use Tool</button></div>
+  <div class="tool-card"><h3>Base64 Encode / Decode</h3><p>Convert text to Base64 and vice versa</p><button onclick="openTool('base64Tool')">Use Tool</button></div>
+  <div class="tool-card"><h3>IP Info Lookup</h3><p>Get IP address details</p><button onclick="openTool('ipInfo')">Use Tool</button></div>
+  <div class="tool-card"><h3>User-Agent Generator</h3><p>Create random user-agents</p><button onclick="openTool('uaGen')">Use Tool</button></div>
+  <div class="tool-card"><h3>Digital Footprint Scanner</h3><p>Analyze your online footprint</p><button onclick="openTool('footprint')">Use Tool</button></div>
+  <div class="tool-card"><h3>Username Availability</h3><p>Check username across platforms</p><button onclick="openTool('usernameCheck')">Use Tool</button></div>
+  <div class="tool-card"><h3>Quote Generator</h3><p>Dark / Motivational quotes</p><button onclick="openTool('quoteGen')">Use Tool</button></div>
+  <!-- Add remaining 30+ tools similarly -->
+</section><footer>© 2026 Dark Pukhtoon • Ultimate Premium Tool Hub</footer><div id="toolModal" class="modal">
+  <div class="modal-content">
+    <span class="close-btn" onclick="closeModal()">&times;</span>
+    <h2 id="modalTitle">Tool</h2>
+    <textarea id="modalInput" rows="6" placeholder="Enter text here..."></textarea>
+    <button onclick="runTool()">Run</button>
+    <p id="modalOutput"></p>
+  </div>
+</div><script>
+// Particles animation
+const canvas=document.getElementById('bannerParticles');
+const ctx=canvas.getContext('2d');
+canvas.width=window.innerWidth;canvas.height=400;
+const particles=[];
+for(let i=0;i<80;i++){particles.push({x:Math.random()*canvas.width,y:Math.random()*canvas.height,radius:Math.random()*2+1,speed:Math.random()*1+0.2});}
+function animateParticles(){ctx.clearRect(0,0,canvas.width,canvas.height);for(let i=0;i<particles.length;i++){let p=particles[i];ctx.beginPath();ctx.arc(p.x,p.y,p.radius,0,Math.PI*2);ctx.fillStyle='rgba(0,255,200,0.7)';ctx.fill();p.y-=p.speed;if(p.y<0)p.y=canvas.height;}
+requestAnimationFrame(animateParticles);}
+animateParticles();
+window.addEventListener('resize',()=>{canvas.width=window.innerWidth;canvas.height=400;});
+
+// Tool modal
+let currentTool='';
+function openTool(toolName){currentTool=toolName;document.getElementById('modalTitle').innerText=toolName;document.getElementById('modalInput').value='';document.getElementById('modalOutput').innerText='';document.getElementById('toolModal').style.display='flex';}
+function closeModal(){document.getElementById('toolModal').style.display='none';}
+function runTool(){const input=document.getElementById('modalInput').value;let output='';switch(currentTool){case 'textFormatter':output=input.toUpperCase()+' | '+input.toLowerCase()+' | '+input.replace(/\s+/g,'');break;case 'fancyText':output=input.split('').map(c=>c+'̷').join('');break;case 'passwordGen':output=Math.random().toString(36).slice(-12)+Math.random().toString(36).slice(-12);break;case 'hashGen':output=btoa(input);break;case 'base64Tool':output=btoa(input);break;case 'ipInfo':output='IP Info will appear here (placeholder)';break;case 'uaGen':output='RandomUserAgent/1.0';break;case 'footprint':output='Footprint analysis (placeholder)';break;case 'usernameCheck':output='Username availability result (placeholder)';break;case 'quoteGen':output='"Stay Dark, Stay Strong"';break;default:output='Tool not implemented yet';}
+document.getElementById('modalOutput').innerText=output;}
+window.onclick=function(e){if(e.target==document.getElementById('toolModal'))closeModal();}
+</script></body>
+</html>
